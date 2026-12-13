@@ -1,0 +1,27 @@
+{
+  "name": "ツミキ｜積み木と投影図",
+  "short_name": "ツミキ",
+  "description": "真上から見た方眼を押して積み木を積むと、見取図（立体）と正面図・平面図・右側面図がその場でできます。個数と表面積も表示。90°回して見る、方眼の大きさ変更。クイズは「見取図に合う正面図はどれ？」と「3つの図から、積み木がいちばん多いとき・少",
+  "id": "/tsumiki/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#b45309",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
